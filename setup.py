@@ -36,7 +36,7 @@ setup(
     long_description_content_type="text/markdown",
     author="OCRmyPDF GUI Team",
     author_email="contact@ocrmypdf-gui.org",
-    url="https://github.com/tw4/OCRmyPDF-Qt-GUI-Client",
+    url="https://github.com/mert-turkoglu/OCRmyPDF-Qt-GUI-Client",
     
     packages=find_packages(),
     include_package_data=True,
@@ -95,9 +95,9 @@ setup(
     keywords='ocr pdf tesseract gui pyqt5 document-processing',
     
     project_urls={
-        'Bug Reports': 'https://github.com/tw4/OCRmyPDF-Qt-GUI-Client/issues',
-        'Source': 'https://github.com/tw4/OCRmyPDF-Qt-GUI-Client',
-        'Documentation': 'https://github.com/tw4/OCRmyPDF-Qt-GUI-Client',
+        'Bug Reports': 'https://github.com/mert-turkoglu/OCRmyPDF-Qt-GUI-Client/issues',
+        'Source': 'https://github.com/mert-turkoglu/OCRmyPDF-Qt-GUI-Client',
+        'Documentation': 'https://github.com/mert-turkoglu/OCRmyPDF-Qt-GUI-Client',
     },
     
     zip_safe=False,

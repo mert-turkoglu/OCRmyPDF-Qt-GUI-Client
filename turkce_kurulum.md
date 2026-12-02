@@ -11,7 +11,7 @@
 
 1. **Projeyi klonla**
 ```cmd
-git clone https://github.com/tw4/OCRmyPDF-Qt-GUI-Client.git
+git clone https://github.com/mert-turkoglu/OCRmyPDF-Qt-GUI-Client.git
 cd OCRmyPDF-Qt-GUI-Client
 ```
 

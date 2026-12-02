@@ -23,7 +23,7 @@ Before contributing, please ensure you have:
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/tw4/OCRmyPDF-Qt-GUI-Client.git
+   git clone https://github.com/mert-turkoglu/OCRmyPDF-Qt-GUI-Client.git
    cd OCRmyPDF-Qt-GUI-Client
    ```
 

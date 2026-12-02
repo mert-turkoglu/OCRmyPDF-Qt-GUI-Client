@@ -205,7 +205,7 @@ Logs are saved to `ocr_gui.log` in the application directory.
 ### Setup Development Environment
 
 ```bash
-git clone https://github.com/tw4/OCRmyPDF-Qt-GUI-Client.git
+git clone https://github.com/mert-turkoglu/OCRmyPDF-Qt-GUI-Client.git
 cd OCRmyPDF-Qt-GUI-Client
 python -m venv venv
 source venv/bin/activate  # On Windows: venv\Scripts\activate
@@ -283,8 +283,8 @@ Please review the individual license terms for each component before commercial 
 ## Support
 
 - **Documentation**: [Read the Docs](https://ocrmypdf-gui.readthedocs.io)
-- **Issues**: [GitHub Issues](https://github.com/tw4/OCRmyPDF-Qt-GUI-Client/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/tw4/OCRmyPDF-Qt-GUI-Client/discussions)
+- **Issues**: [GitHub Issues](https://github.com/mert-turkoglu/OCRmyPDF-Qt-GUI-Client/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/mert-turkoglu/OCRmyPDF-Qt-GUI-Client/discussions)
 
 ## Changelog
 
